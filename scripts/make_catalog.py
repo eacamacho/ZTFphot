@@ -31,7 +31,7 @@ def list_folders(dir):
 
 # In []
 
-def make_catalog(save_path, refcats):
+def make_catalog(save_path, refcats, target_ra=None, target_dec=None):
     catalogs = [file for file in list_files(refcats) if "refsexcat.fits" in file]
 
     for catalog in catalogs:
